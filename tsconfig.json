@@ -1,8 +1,9 @@
-{
+﻿{
   "compilerOptions": {
     "paths": {
       "@fixtures/*":   ["fixtures/*"],
       "@pages/*":      ["pages/*"],
+      "@components/*": ["components/*"],
       "@helpers/*":    ["helpers/*"]
     }
   }
